@@ -36,6 +36,8 @@ The framework architecture establishes a bidirectional, intelligent digital brid
 The pipeline's real-time kinematic results have been successfully plotted and benchmarked under severe clinical test constraints:
 *   **Before CSB:** Demonstrates a drop-foot paralysis configuration sagging at a negative structural angle of **-15°**.
 *   **After CSB:** Visualizes instantaneous AI-controlled rehabilitation, stabilizing active foot lifting at **+12.2°** driven by the 91.50 N closed-loop actuation framework.
+*   <img width="536" height="640" alt="الكاحل و الركبه" src="https://github.com/user-attachments/assets/007fda05-4306-4f83-9fa1-14c383f266c9" />
+
 
 ---
 *Developed under strict computational medicine and cybernetic validation standards.*
